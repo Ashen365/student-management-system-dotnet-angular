@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ashen\\desktop\\student-management-system\\backend\\StudentManagementSystem.Domain\\StudentManagementSystem.Domain.csproj": {}
+    "C:\\Users\\ashen\\Desktop\\student-management-system-dotnet-angular\\backend\\StudentManagementSystem.Domain\\StudentManagementSystem.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ashen\\desktop\\student-management-system\\backend\\StudentManagementSystem.Domain\\StudentManagementSystem.Domain.csproj": {
+    "C:\\Users\\ashen\\Desktop\\student-management-system-dotnet-angular\\backend\\StudentManagementSystem.Domain\\StudentManagementSystem.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ashen\\desktop\\student-management-system\\backend\\StudentManagementSystem.Domain\\StudentManagementSystem.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\ashen\\Desktop\\student-management-system-dotnet-angular\\backend\\StudentManagementSystem.Domain\\StudentManagementSystem.Domain.csproj",
         "projectName": "StudentManagementSystem.Domain",
-        "projectPath": "C:\\Users\\ashen\\desktop\\student-management-system\\backend\\StudentManagementSystem.Domain\\StudentManagementSystem.Domain.csproj",
+        "projectPath": "C:\\Users\\ashen\\Desktop\\student-management-system-dotnet-angular\\backend\\StudentManagementSystem.Domain\\StudentManagementSystem.Domain.csproj",
         "packagesPath": "C:\\Users\\ashen\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ashen\\desktop\\student-management-system\\backend\\StudentManagementSystem.Domain\\obj\\",
+        "outputPath": "C:\\Users\\ashen\\Desktop\\student-management-system-dotnet-angular\\backend\\StudentManagementSystem.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\ashen\\AppData\\Roaming\\NuGet\\NuGet.Config"

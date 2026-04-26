@@ -36,6 +36,29 @@
             "related": ".pdb;.xml"
           }
         }
+      },
+      "StudentManagementSystem.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "StudentManagementSystem.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/StudentManagementSystem.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/StudentManagementSystem.Application.dll": {}
+        }
+      },
+      "StudentManagementSystem.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/StudentManagementSystem.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/StudentManagementSystem.Domain.dll": {}
+        }
       }
     }
   },
@@ -75,11 +98,22 @@
         "microsoft.openapi.2.0.0.nupkg.sha512",
         "microsoft.openapi.nuspec"
       ]
+    },
+    "StudentManagementSystem.Application/1.0.0": {
+      "type": "project",
+      "path": "../StudentManagementSystem.Application/StudentManagementSystem.Application.csproj",
+      "msbuildProject": "../StudentManagementSystem.Application/StudentManagementSystem.Application.csproj"
+    },
+    "StudentManagementSystem.Domain/1.0.0": {
+      "type": "project",
+      "path": "../StudentManagementSystem.Domain/StudentManagementSystem.Domain.csproj",
+      "msbuildProject": "../StudentManagementSystem.Domain/StudentManagementSystem.Domain.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "Microsoft.AspNetCore.OpenApi >= 10.0.7"
+      "Microsoft.AspNetCore.OpenApi >= 10.0.7",
+      "StudentManagementSystem.Application >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -88,11 +122,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ashen\\desktop\\student-management-system\\backend\\StudentManagementSystem.API\\StudentManagementSystem.API.csproj",
+      "projectUniqueName": "C:\\Users\\ashen\\Desktop\\student-management-system-dotnet-angular\\backend\\StudentManagementSystem.API\\StudentManagementSystem.API.csproj",
       "projectName": "StudentManagementSystem.API",
-      "projectPath": "C:\\Users\\ashen\\desktop\\student-management-system\\backend\\StudentManagementSystem.API\\StudentManagementSystem.API.csproj",
+      "projectPath": "C:\\Users\\ashen\\Desktop\\student-management-system-dotnet-angular\\backend\\StudentManagementSystem.API\\StudentManagementSystem.API.csproj",
       "packagesPath": "C:\\Users\\ashen\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ashen\\desktop\\student-management-system\\backend\\StudentManagementSystem.API\\obj\\",
+      "outputPath": "C:\\Users\\ashen\\Desktop\\student-management-system-dotnet-angular\\backend\\StudentManagementSystem.API\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ashen\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -106,7 +140,11 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\ashen\\Desktop\\student-management-system-dotnet-angular\\backend\\StudentManagementSystem.Application\\StudentManagementSystem.Application.csproj": {
+              "projectPath": "C:\\Users\\ashen\\Desktop\\student-management-system-dotnet-angular\\backend\\StudentManagementSystem.Application\\StudentManagementSystem.Application.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
